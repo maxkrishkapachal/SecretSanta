@@ -4,8 +4,8 @@
 }
 
 @font-face {
-    font-family: "Grinched";
-    src: url('res/fonts/Grinched/Grinched2.0.ttf') format('truetype');
+    font-family: "Snowy Christmas"'
+    src: url('res/fonts/SnowyChristmas/SnowyChristmas.otf') format('truetype');
 }
 
 @font-face {
@@ -43,7 +43,7 @@ header {
 }
 
 header h1 {
-    font-family: 'Grinched';
+    font-family: 'Christmas Chimney';
     font-size: 36px;
     color: var(--Red);
     margin-bottom: 8px;
@@ -66,7 +66,7 @@ header h1 {
 }
 
 .card h2 {
-    font-family: 'Shielfie';
+    font-family: 'Snowy Christmas';
     font-size: 23px;
     color: var(--Red);
     margin: 0 0 15px;
