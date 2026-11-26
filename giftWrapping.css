@@ -1,0 +1,117 @@
+@font-face {
+    font-family: "Christmas Chimney";
+    src: url('res/fonts/ChristmasChimney/ChristmasChimney.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: "Grinched";
+    src: url('res/fonts/Grinched/Grinched2.0.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: "Shielfie Christmas";
+    src: url('res/fonts/Shielfie/ShielfieChristmas.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: "Shielfie";
+    src: url('res/fonts/Shielfie/Shielfie.ttf') format('truetype');
+}
+
+:root {
+    --MaxRed: #DD1C1A;
+    --DPasGreen: #4CB944;
+    --HunterGreen: #2E5339;
+    --MiddleGreen: #008000;
+    --AntWhite: #FFEEDB;
+    --Gold: #C9A227;
+}
+
+
+html {
+    background-color: var(--AntWhite);
+}
+
+h1 {    
+    text-align: center;
+    font-size: 140px;
+    margin: 15px 0px;
+    padding-bottom: 25px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 100px;
+    margin: 15px 0px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    color: var(--MiddleGreen);
+    font-family: 'Shielfie';
+}
+
+h3 {
+    text-align: center;
+    font-size: 50px;
+    color: var(--MaxRed);
+    font-family: 'Shielfie';
+}
+
+.titles {
+    display: grid;
+}
+ 
+.title1, .title2 {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.title1 {
+    color: var(--MiddleGreen);
+    font-family: 'Shielfie Christmas';
+}
+
+.title2 {
+    color: var(--MaxRed);
+    font-family: 'Shielfie';
+}
+
+hr {
+    border: 0;
+    height: 5px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    background-image: linear-gradient(to right, transparent, var(--Gold), transparent);    
+}
+
+.gallery {
+    line-height: 0;
+    -webkit-column-count: 3; /* split it into 5 columns */
+    -webkit-column-gap: 5px; /* give it a 5px gap between columns */
+    -moz-column-count: 3;
+    -moz-column-gap: 5px;
+    column-count: 3;
+    column-gap: 5px;
+}
+
+.gallery img {
+    width: 100% !important;
+    height: auto !important;
+    margin-bottom: 5px; /* to match column gap */
+    filter: saturate(1.2)
+}
+
+@media (max-width: 800px) {
+    .gallery {
+        -moz-column-count:    2;
+        -webkit-column-count: 2;
+        column-count:         2;
+    }
+}
+
+@media (max-width: 400px) {
+    .gallery {
+        -moz-column-count:    1;
+        -webkit-column-count: 1;
+        column-count:         1;
+    }
+}
