@@ -1,6 +1,6 @@
 @font-face {
-    font-family: "Christmas Chimney";
-    src: url('res/fonts/ChristmasChimney/ChristmasChimney.ttf') format('truetype');
+    font-family: "Aloevera";
+    src: url('res/fonts/Aloevera/Aloevera-OVoWO.ttf') format('truetype');
 }
 
 @font-face {
@@ -43,8 +43,8 @@ header {
 }
 
 header h1 {
-    font-family: 'Snowy Christmas';
-    font-size: 40px;
+    font-family: 'Aloevera';
+    font-size: 100px;
     color: var(--Red);
     margin-bottom: 8px;
 }
@@ -66,7 +66,7 @@ header h1 {
 }
 
 .card h2 {
-    font-family: 'Snowy Christmas';
+    font-family: 'Aloevera';
     font-size: 23px;
     color: var(--Red);
     margin: 0 0 15px;
