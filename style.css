@@ -44,13 +44,13 @@ header {
 
 header h1 {
     font-family: 'Aloevera';
-    font-size: 100px;
+    font-size: 70px;
     color: var(--Red);
     margin-bottom: 8px;
 }
 
 .container {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
