@@ -43,7 +43,7 @@ header {
 }
 
 header h1 {
-    font-family: 'Christmas Chimney';
+    font-family: 'Shielfie Christmas';
     font-size: 36px;
     color: var(--Red);
     margin-bottom: 8px;
@@ -66,7 +66,7 @@ header h1 {
 }
 
 .card h2 {
-    font-family: 'Snowy Christmas';
+    font-family: 'Shielfie';
     font-size: 23px;
     color: var(--Red);
     margin: 0 0 15px;
