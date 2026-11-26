@@ -4,8 +4,8 @@
 }
 
 @font-face {
-    font-family: "Snowy Christmas"'
-    src: url('res/fonts/SnowyChristmas/SnowyChristmas.otf') format('truetype');
+    font-family: "Snowy Christmas";
+    src: url('res/fonts/SnowyChristmas/SnowyChristmas.otf') format('opentype');
 }
 
 @font-face {
