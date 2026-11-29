@@ -49,6 +49,12 @@ header h1 {
     margin-bottom: 8px;
 }
 
+header h3 {
+    font-family: 'Aloevera';
+    font-size: 40px;
+    color: var(--White);
+}
+
 .container {
     max-width: 1000px;
     margin: 0 auto;
@@ -98,7 +104,11 @@ footer {
     }
 
     header h1 {
-        font-size: 20px;
+        font-size: 30px;
+    }
+
+    header h3 {
+        font-size: 17px;
     }
 
     .card h2 {
